@@ -1,0 +1,19 @@
+/* ProductDetails.module.css */
+
+.container {
+  min-height: 100vh;
+
+  background: #f4f7fb;
+
+  padding: 40px;
+
+  font-family: Arial, sans-serif;
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+  .container {
+    padding: 20px;
+  }
+}

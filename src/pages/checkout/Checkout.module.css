@@ -1,0 +1,39 @@
+/* Checkout.module.css */
+
+.container {
+  min-height: 100vh;
+
+  background: #f4f7fb;
+
+  padding: 40px;
+
+  font-family: Arial, sans-serif;
+}
+
+.wrapper {
+  max-width: 1200px;
+
+  margin: 0 auto;
+
+  display: grid;
+
+  grid-template-columns: 1fr 400px;
+
+  gap: 30px;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+  .wrapper {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+  .container {
+    padding: 20px;
+  }
+}

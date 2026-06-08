@@ -1,0 +1,52 @@
+.container {
+  min-height: 100vh;
+
+  background: #f4f7fb;
+
+  padding: 40px;
+
+  font-family: Arial, sans-serif;
+}
+
+.heading {
+  font-size: 2.5rem;
+
+  color: #111827;
+
+  margin-bottom: 30px;
+}
+
+.wrapper {
+  display: grid;
+
+  grid-template-columns: 1fr 350px;
+
+  gap: 30px;
+}
+
+.cartItems {
+  display: flex;
+  flex-direction: column;
+
+  gap: 20px;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+  .wrapper {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .container {
+    padding: 20px;
+  }
+
+  .heading {
+    font-size: 2rem;
+  }
+}

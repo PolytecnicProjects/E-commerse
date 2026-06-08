@@ -1,0 +1,66 @@
+/* Catalog.module.css */
+
+.container {
+  padding: 40px;
+
+  min-height: 100vh;
+
+  background: #f4f7fb;
+
+  font-family: Arial, sans-serif;
+}
+
+.heading {
+  text-align: center;
+
+  font-size: 2.5rem;
+  font-weight: 700;
+
+  margin-bottom: 35px;
+
+  color: #111827;
+}
+
+/* Product Grid */
+
+.grid {
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 18px;
+}
+
+/* Tablet */
+
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .container {
+    padding: 20px;
+  }
+
+  .heading {
+    font-size: 2rem;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .heading {
+    font-size: 1.7rem;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
